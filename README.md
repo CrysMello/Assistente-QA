@@ -26,15 +26,15 @@ python -m PyInstaller --onefile --windowed Assistente_QA.py
 
 🤖 Geração Inteligente: Cria casos de teste aplicando técnicas de teste
 
-📊 Relatórios Estruturados: Exporta para Excel com organização profissional
-SSS
+📊 Relatórios Estruturados: Exporta para Excel com organização
+
 🎯 Abordagens de Teste:
 
-Casos positivos (fluxo principal/happy path)
+Casos positivos (fluxo principal)
 
 Casos negativos (tratamento de erros)
 
-Casos de borda (testes de limite)
+Análise de Valor Limite (testes de limite)
 
 🖥️ Interface Simplificada: Design intuitivo para QA
 
@@ -49,8 +49,12 @@ Gere casos de teste automaticamente
 Exporte para Excel para documentação
 
 Estrutura do Relatório Gerado:
-Caso de Teste	Dado	Quando	Então
-CT01_01 - Login - Fluxo Válido	Dado usuário registrado	Quando insere credenciais corretas	Então acesso é concedido
+Caso de Teste| Dado	| Quando	| Então
+CT01_01 - Login - Fluxo Válido	
+Dado usuário registrado	
+Quando insere credenciais corretas	
+Então acesso é concedido
+
 🧪 Casos de Uso no QA
 Documento de requisitos:
 
@@ -70,9 +74,9 @@ CT02_01 - Recuperar senha - Email válido
 
 CT02_02 - Recuperar senha - Email inválido
 
-...e mais casos completos
 
 🔧 Tecnologias do Assistente
+
 Python 3.8+ com interface Tkinter
 
 Pandas para processamento de dados
@@ -105,15 +109,15 @@ Facilidade de uso sem conhecimentos técnicos
 Portabilidade - funciona sem instalação
 
 🎯 Para Analistas de Teste:
+
 Gera estrutura Gherkin
 
 Organiza casos por funcionalidade
 
-Aplica best practices de teste
-
 Exporta para ferramentas de gestão
 
 ⚠️ Informações Importantes
+
 ✅ O que o Assistente FAZ:
 Analisa documentos de requisitos automaticamente
 
@@ -124,6 +128,7 @@ Aplica técnicas de teste consolidadas
 Exporta para Excel para documentação
 
 🔄 Quando recompilar (APENAS se):
+
 Modificar o código fonte Assistente_QA.py
 
 Adicionar novas funcionalidades ao assistente
@@ -133,6 +138,7 @@ Atualizar técnicas de análise de QA
 Corrigir ou melhorar o sistema
 
 🚫 O que NÃO é necessário:
+
 Conhecimento de programação para usar
 
 Instalação de Python ou bibliotecas
@@ -163,6 +169,7 @@ Feche arquivos Excel abertos antes de exportar
 Verifique permissões de escrita na pasta
 
 <div align="center">
+  
 * ASSISTENTE DE QA PRONTO!
 Execute o Assistente_QA.exe e otimize seu processo de QA!
 
